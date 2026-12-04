@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="490" viewBox="0 0 640 490" role="img" aria-labelledby="title desc">
+<title id="title">突破与最高荣誉的时间差</title><desc id="desc">1993年高亮度蓝色LED发布，2001年日文著作出版，2014年获诺奖。两个间隔约21年和13年，期间已有其他学界、产业与奖项认可。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10" fill="none" stroke="#546570" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}.en{font-family:Georgia,"Times New Roman",serif}</style>
+<rect width="640" height="490" fill="#ffffff"/>
+<text x="36" y="40" font-size="14" fill="#546570" text-anchor="start" font-weight="400" letter-spacing="1.2">BEFORE THE GENIUS / RESEARCH FIGURES</text>
+<text x="36" y="87" font-size="30" fill="#192a34" text-anchor="start" font-weight="600">突破与最高荣誉的时间差</text>
+<text x="36" y="121" font-size="19" fill="#546570" text-anchor="start" font-weight="400">蓝光 LED 的实际效用，早于诺贝尔奖的确认</text>
+<line x1="60" y1="250" x2="580" y2="250" stroke="#192a34" stroke-width="2"/>
+<circle cx="60.0" cy="250" r="7" fill="#195f86"/>
+<text x="60.0" y="215" font-size="29" fill="#192a34" text-anchor="start" font-weight="600">1993</text>
+<text x="60.0" y="291" font-size="21" fill="#192a34" text-anchor="start" font-weight="400">蓝光 LED 发布</text>
+<circle cx="258.0952380952381" cy="250" r="7" fill="#546570"/>
+<text x="258.0952380952381" y="215" font-size="29" fill="#192a34" text-anchor="middle" font-weight="600">2001</text>
+<text x="258.0952380952381" y="317" font-size="21" fill="#192a34" text-anchor="middle" font-weight="400">日文著作出版</text>
+<circle cx="580.0" cy="250" r="7" fill="#195f86"/>
+<text x="580.0" y="215" font-size="29" fill="#192a34" text-anchor="end" font-weight="600">2014</text>
+<text x="580.0" y="291" font-size="21" fill="#192a34" text-anchor="end" font-weight="400">诺贝尔奖</text>
+<line x1="60" y1="169" x2="580" y2="169" stroke="#195f86" stroke-width="2"/>
+<line x1="60" y1="169" x2="60" y2="180" stroke="#195f86" stroke-width="2"/>
+<line x1="580" y1="169" x2="580" y2="180" stroke="#195f86" stroke-width="2"/>
+<text x="320" y="159" font-size="22" fill="#195f86" text-anchor="middle" font-weight="600">约 21 年</text>
+<line x1="258.0952380952381" y1="336" x2="580" y2="336" stroke="#546570" stroke-width="1.5"/>
+<line x1="258.0952380952381" y1="325" x2="258.0952380952381" y2="336" stroke="#546570" stroke-width="1.5"/>
+<line x1="580" y1="325" x2="580" y2="336" stroke="#546570" stroke-width="1.5"/>
+<text x="419.04761904761904" y="368" font-size="22" fill="#546570" text-anchor="middle" font-weight="400">约 13 年</text>
+<text x="36" y="422" font-size="21" fill="#192a34" text-anchor="start" font-weight="400">这是节点间隔，不是“此前无人认可”。</text>
+<text x="36" y="458" font-size="18" fill="#546570" text-anchor="start" font-weight="400">来源：诺奖官网传记、获奖公告、日文出版书目。</text>
+</svg>

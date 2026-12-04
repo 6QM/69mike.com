@@ -202,6 +202,18 @@ Series 页面：
 /series/human-capital-etf/
 ```
 
+### Before the Genius
+
+人物研究、叙事非虚构与个人思想探索归入此系列。先尊重真实成长经历，再形成作者的分析；与其他项目的联系可以在正文中展开，无须同时归入多个系列。
+
+```yaml
+categories: ["Essay"]
+series: ["Before the Genius"]
+tags: ["biography", "research", "learning"]
+```
+
+系列入口：`/series/before-the-genius/`。稳定介绍维护在 `content/series/before-the-genius/_index.md`；项目与首页入口仍由 `data/projects.yaml` 统一提供。
+
 规则：
 
 - `series` 表示文章属于哪个长期项目。
@@ -209,6 +221,8 @@ Series 页面：
 - 不要只用 tag 代替 Series。
 - Series 稳定介绍维护在 `content/series/<series-slug>/_index.md`。
 - 不要把 Human Capital ETF 描述成真实金融 ETF、证券或投资基金。
+
+文章图示可存放在 `static/images/essays/<slug>/`，优先使用可编辑的 SVG，并提供正文替代说明、来源及模型边界。`scripts/generate-before-the-world-figures.py` 可重建《在世界认可你之前》的六幅图；其史料核验与模型参数保存在 `docs/research/2026-12-03-before-the-world-recognizes-you.md`。文章写作日期与实际发布日期不同的，可在正文保留写作日期，front matter 使用实际发布日期。
 
 ## 8. 更新 Projects 页面
 

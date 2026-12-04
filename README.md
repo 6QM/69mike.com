@@ -80,7 +80,7 @@ Current project landing pages:
 - The Worker Investor: `https://theworkerinvestor.com`
 - Human Capital ETF: `https://humancapitaletf.com`
 - Compounding Yourself: project metadata only for now.
-- Before the Genius: project metadata only for now.
+- Before the Genius: `/series/before-the-genius/`, biographical research essays and intellectual inquiry.
 
 Use Hugo's `series` taxonomy for project identity and `tags` for the subjects discussed by an individual essay. For a new The Worker Investor essay, use:
 
@@ -112,6 +112,7 @@ The corresponding archive pages are generated automatically:
 
 - `/series/the-worker-investor/`
 - `/series/human-capital-etf/`
+- `/series/before-the-genius/`
 
 Each series introduction is maintained once in `content/series/<series-slug>/_index.md`. New essays appear automatically on the matching series page while remaining visible in `/posts/`, the homepage, Archive, Search, and Tags. Individual essay pages automatically show their series membership.
 

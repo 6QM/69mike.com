@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="740" viewBox="0 0 640 740" role="img" aria-labelledby="title desc">
+<title id="title">从知识积累到创造性研究</title><desc id="desc">观察现实或研读理论，界定问题，调用知识，建立方法与工具，实施验证，再形成新知识与新问题。箭头表达分析关系，不是固定研究程序。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10" fill="none" stroke="#546570" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}.en{font-family:Georgia,"Times New Roman",serif}</style>
+<rect width="640" height="740" fill="#ffffff"/>
+<text x="36" y="40" font-size="14" fill="#546570" text-anchor="start" font-weight="400" letter-spacing="1.2">BEFORE THE GENIUS / RESEARCH FIGURES</text>
+<text x="36" y="87" font-size="30" fill="#192a34" text-anchor="start" font-weight="600">从知识积累到创造性研究</text>
+<text x="36" y="121" font-size="19" fill="#546570" text-anchor="start" font-weight="400">知识与问题可以互为起点</text>
+<rect x="88" y="156" width="516" height="66" fill="#f5f7f8" stroke="none"/>
+<text x="108" y="185" font-size="25" fill="#192a34" text-anchor="start" font-weight="600">观察现实 / 研读理论</text>
+<text x="108" y="211" font-size="18" fill="#546570" text-anchor="start" font-weight="400">问题也可能来自理论内部</text>
+<line x1="346" y1="223" x2="346" y2="235" stroke="#546570" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="88" y="238" width="516" height="66" fill="#eef5f8" stroke="none"/>
+<text x="108" y="267" font-size="25" fill="#195f86" text-anchor="start" font-weight="600">界定值得解决的问题</text>
+<text x="108" y="293" font-size="18" fill="#546570" text-anchor="start" font-weight="400">明确目标、条件与边界</text>
+<line x1="346" y1="305" x2="346" y2="317" stroke="#546570" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="88" y="320" width="516" height="66" fill="#f5f7f8" stroke="none"/>
+<text x="108" y="349" font-size="25" fill="#192a34" text-anchor="start" font-weight="600">调用并补充所需知识</text>
+<text x="108" y="375" font-size="18" fill="#546570" text-anchor="start" font-weight="400">让已有积累参与当前问题</text>
+<line x1="346" y1="387" x2="346" y2="399" stroke="#546570" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="88" y="402" width="516" height="66" fill="#f5f7f8" stroke="none"/>
+<text x="108" y="431" font-size="25" fill="#192a34" text-anchor="start" font-weight="600">建立方法与工具</text>
+<text x="108" y="457" font-size="18" fill="#546570" text-anchor="start" font-weight="400">算法、装置、实验或系统</text>
+<line x1="346" y1="469" x2="346" y2="481" stroke="#546570" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="88" y="484" width="516" height="66" fill="#f5f7f8" stroke="none"/>
+<text x="108" y="513" font-size="25" fill="#192a34" text-anchor="start" font-weight="600">实施、测量与修正</text>
+<text x="108" y="539" font-size="18" fill="#546570" text-anchor="start" font-weight="400">让结果接受检验</text>
+<line x1="346" y1="551" x2="346" y2="563" stroke="#546570" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="88" y="566" width="516" height="66" fill="#eef5f8" stroke="none"/>
+<text x="108" y="595" font-size="25" fill="#195f86" text-anchor="start" font-weight="600">形成新知识与新问题</text>
+<text x="108" y="621" font-size="18" fill="#546570" text-anchor="start" font-weight="400">成为下一轮研究的起点</text>
+<path d="M88 599H48V189H80" fill="none" stroke="#195f86" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="36" y="708" font-size="18" fill="#546570" text-anchor="start" font-weight="400">本文的过程提炼 · 并非所有研究必须遵循的固定步骤</text>
+</svg>
